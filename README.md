@@ -25,6 +25,12 @@
 
 **Ghumfir** is a full-stack Nepal travel planner (CACS452, Project III) that builds day-by-day itineraries around **real road transit times**, **real costs in NPR**, and **your exact budget** — and explains how it reached every decision.
 
+<p align="center">
+  <a href="https://ghumfir-nine.vercel.app">
+    <img src="docs/screenshots/live-preview.png" alt="Ghumfir Live Preview" width="92%" />
+  </a>
+</p>
+
 ---
 
 ## Features

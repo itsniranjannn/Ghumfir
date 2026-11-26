@@ -1,9 +1,9 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:0d1117,50:065f46,100:10b981&section=header&text=Ghumfir%20(%E0%A4%98%E0%A5%81%E0%A4%AE%E0%A4%AB%E0%A4%BF%E0%A4%B0)&fontSize=42&fontColor=ffffff&fontAlignY=38" width="100%" alt="Ghumfir Header"/>
+<img src="https://capsule-render.vercel.app/api?type=venom&height=130&color=0:0d1117,50:065f46,100:10b981&section=header&text=Ghumfir%20(%E0%A4%98%E0%A5%81%E0%A4%AE%E0%A4%AB%E0%A4%BF%E0%A4%B0)&fontSize=42&fontColor=ffffff&fontAlignY=38&animation=fadeIn" width="100%" alt="Ghumfir Header"/>
 
 <a href="https://ghumfir-nine.vercel.app">
-  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=21&duration=2800&pause=900&color=10B981&center=true&vCenter=true&width=680&lines=Plan+a+Nepal+trip+around+real+road+times.;Real+costs+in+Nepalese+Rupees+(NPR).;7+custom+algorithms+built+from+scratch.;TSP+%2B+Knapsack+%2B+BM25+%2B+Hybrid+Recommender." alt="Typing animation"/>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=2600&pause=800&color=10B981&center=true&vCenter=true&width=680&lines=Plan+a+Nepal+trip+around+real+road+times.;Real+costs+in+Nepalese+Rupees+(NPR).;7+custom+algorithms+built+from+scratch.;TSP+%2B+Knapsack+%2B+BM25+%2B+Hybrid+Recommender." alt="Typing animation"/>
 </a>
 
 <br/>
